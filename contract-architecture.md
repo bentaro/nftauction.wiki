@@ -1,7 +1,7 @@
-# State
+## State
 
 
-# Methods
+## Methods
 * init
 * handle
 * stake_token
