@@ -3,15 +3,17 @@
 
 ## Methods
 
-### pub
+### public
 * init
 * handle
+* query
 * stake_token
 * withdraw_token
 * list_nft
 * bid_nft
+* end_bid
 
-###priv
+### private
 * send_token
 * send_nft
 
