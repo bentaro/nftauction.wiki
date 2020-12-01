@@ -1,6 +1,6 @@
 ## State
 
-*State
+* State
 ** denom: String
 ** owner: CanonicalAddr
 ** poll_count: u64
