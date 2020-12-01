@@ -4,18 +4,19 @@
   - denom: String
   - owner: CanonicalAddr
   - poll_count: u64
-  - pub staked_tokens: Uint128
+  - staked_tokens: Uint128
 
 - TokenManager
   - token_balance: Uint128
   - locked_tokens: Vec<(u64, Uint128)>
-  - participated_polls: Vec<u64>
+  - participated_bid: Vec<u64>
 
-- Voter
-  - vote: String
-  - weight: Uint128
+- bidder
+  - denom: String
+  - token_id: String
+  - price: Uint128
 
-- PollStatus
+- PollStatus(enum)
   - InProgress
   - Tally
   - Passed
@@ -24,23 +25,22 @@
 ## Msg
 
 - BitNft 
-  - poll_id: u64
-  - vote: String
-  - weight: Uint128
+  - list_id: u64
+  - denom: String
+  - token_id: String
+  - price: Uint128
 
-- StakeVotingTokens
-
-- WithdrawVotingTokens
+- WithdrawTokens
   - amount: Option<Uint128>
 
-- CreatePoll 
-  - quorum_percentage: Option<u8>
+- ListNft
   - description: String
   - start_height: Option<u64>
   - end_height: Option<u64>
+  - start_price: Uint128
 
-- EndPoll
-  - poll_id: u64
+- EndList
+  - list_id: u64
 
 ## Methods
 
