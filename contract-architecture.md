@@ -1,10 +1,10 @@
 ## State
 
 - State
--- denom: String
--- owner: CanonicalAddr
--- poll_count: u64
--- pub staked_tokens: Uint128
+  - denom: String
+  - owner: CanonicalAddr
+  - poll_count: u64
+  - pub staked_tokens: Uint128
 
 TokenManager
 token_balance: Uint128
