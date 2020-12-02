@@ -13,7 +13,6 @@
   - participated_bid: Vec<u64>
 
 - bidder
-  - denom: String
   - token_id: String
   - price: Uint128
 
@@ -29,10 +28,10 @@
   - highest_bid: Uint128
   - minimum_bid : Uint128
   - bidders: Vec<CanonicalAddr>
-  - bidder_info: Vec<Voter>
   - end_height: u64
   - start_height: Option<u64>
   - description: String
+  - denom: String
 
 ## Msg
 
