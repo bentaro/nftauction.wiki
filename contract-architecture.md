@@ -9,6 +9,7 @@
 - TokenManager
   - token_balance: Uint128
   - locked_tokens: Vec<(u64, Uint128)>
+  - locked_nfts: Vec<(u64, String)>
   - participated_bid: Vec<u64>
 
 - bidder
