@@ -13,7 +13,7 @@
   - participated_bid: Vec<u64>
 
 - bidder
-  - token_id: String
+  - listing_id: String
   - price: Uint128
 
 - BidStatus(enum)
